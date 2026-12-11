@@ -1,0 +1,7 @@
+[package]
+name = "software_arc_raiders_2026"
+version = "0.1.15"
+edition = "2021"
+
+[dependencies]
+# 8vdn-b6be
