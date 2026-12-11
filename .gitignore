@@ -1,0 +1,6 @@
+# 3q42-5babb2
+*.log
+*.lock.bak
+.DS_Store
+obj/
+# 6zt9-9c21
