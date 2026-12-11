@@ -1,0 +1,15 @@
+{
+  "build": "3q42-5babb2",
+  "stack": [
+    "rust",
+    "javascript",
+    "csharp"
+  ],
+  "flags": {
+    "core": true,
+    "utils": false,
+    "misc": true
+  },
+  "revision": 550,
+  "rev": "hh3g-ba43"
+}
